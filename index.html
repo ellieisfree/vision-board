@@ -99,13 +99,13 @@ footer .by{margin:14px 0 0;font-size:14px;color:var(--sub)}
     <ol class="do">
       <li>위에서 프롬프트 복사하기</li>
       <li>챗GPT 새 채팅에 붙여 넣고 보내기<span>임시 채팅에서는 이미지가 만들어지지 않았어요</span></li>
-      <li>챗GPT가 물어보면 키워드 답하기<span>예: 건강, 논문, 강의, 한강 산책, 바다, 여행, 꽃</span></li>
+      <li>챗GPT가 물어보면 키워드 답하기<span>이루고 싶은 것: 건강, 논문, 강의<br>자주 보고 싶은 것: 한강 산책, 바다, 꽃<br>컬러톤: 연보라, 베이지</span></li>
       <li>나온 이미지 저장하기<span>제가 했을 때는 4분쯤 걸렸어요</span></li>
       <li>잠금화면으로 바꾸기<span>아이폰: 설정 &gt; 배경화면 &gt; 새로운 배경화면 추가<br>갤럭시: 갤러리에서 이미지 열기<br>더보기 &gt; 배경화면으로 설정</span></li>
     </ol>
   </section>
   <section class="exs">
-    <h2>이 프롬프트로 만든 예시</h2>
+    <h2>연보라와 베이지 톤 예시</h2>
     <img class="ex" src="example.jpg" width="760" height="1648" alt="바다, 한강, 숲길, 도서관, 마이크 사진을 오려 붙인 2027 비전보드 폰 배경">
     <p class="fn">사진은 챗GPT가 Pexels에서 찾은 실제 사진이에요</p>
   </section>
@@ -118,7 +118,7 @@ footer .by{margin:14px 0 0;font-size:14px;color:var(--sub)}
 </main>
 <footer><p class="by">만든 사람 <a href="https://www.instagram.com/ellieisfree/" target="_blank" rel="noopener">@ellieisfree</a></p></footer>
 <script>
-const T="2027년 비전보드로 쓸 휴대폰 잠금화면을 만들어 줘. 먼저 내년에 이루고 싶은 것과 자주 보고 싶은 것을 키워드로 물어봐 줘. 내가 키워드를 말하면 Unsplash나 Pexels 같은 무료 스톡 사진 사이트에서 상업적으로 써도 되는 실제 사진 12장을 네가 직접 찾아 내려받아 줘. 상표나 얼굴이 크게 보이는 사진은 빼 줘. 사진을 새로 그리지 말고 찾은 사진을 그대로 편집해서 세로로 긴 콜라주 한 장(1170x2532)을 만들어 줘. 잡지를 손으로 찢어 붙인 것처럼 해 줘. 풍경과 공간 사진은 가장자리를 잘고 불규칙하게 찢고, 하얀 종이 단면의 두께도 자리마다 다르게 해 줘. 꽃, 과일, 컵 같은 물건 사진 서너 장은 배경 없이 가위로 모양대로 오려서 하얀 테두리를 남기고 사진들이 만나는 자리 위에 얹어 줘. 한 줄에 두세 장씩 크기를 다르게 놓고, 조각마다 2도에서 8도씩 기울여서 서로 겹치게 붙여 줘. 한 장이 화면의 4분의 1을 넘지 않게 하고 빈 곳은 없게 해 줘. 조각 아래에는 부드러운 그림자를 넣고, 연보라색과 베이지색 마스킹 테이프를 세 군데만 붙여 줘. 글자는 찢은 종이 조각에 명조체로 적은 \"2027\" 하나만 넣어 줘. 시계가 놓일 맨 위에는 하늘이나 바다처럼 단순한 사진을 놓아 줘. 다 만들면 쓴 사진의 주소를 알려 줘.",$=i=>document.getElementById(i);$('pr').textContent=T;
+const T="2027년 비전보드로 쓸 휴대폰 잠금화면을 만들어 줘. 먼저 내년에 이루고 싶은 것, 자주 보고 싶은 것, 원하는 컬러톤을 키워드로 물어봐 줘. 내가 키워드를 말하면 Unsplash나 Pexels 같은 무료 스톡 사진 사이트에서 상업적으로 써도 되는 실제 사진 12장을 네가 직접 찾아 내려받아 줘. 사진은 내가 답한 컬러톤과 어울리는 색감으로 골라 주고, 상표나 얼굴이 크게 보이는 사진은 빼 줘. 사진을 새로 그리지 말고 찾은 사진을 그대로 편집해서 세로로 긴 콜라주 한 장(1170x2532)을 만들어 줘. 잡지를 손으로 찢어 붙인 것처럼 해 줘. 풍경과 공간 사진은 가장자리를 잘고 불규칙하게 찢고, 하얀 종이 단면의 두께도 자리마다 다르게 해 줘. 꽃, 과일, 컵 같은 물건 사진 서너 장은 배경 없이 가위로 모양대로 오려서 하얀 테두리를 남기고 사진들이 만나는 자리 위에 얹어 줘. 한 줄에 두세 장씩 크기를 다르게 놓고, 조각마다 2도에서 8도씩 기울여서 서로 겹치게 붙여 줘. 한 장이 화면의 4분의 1을 넘지 않게 하고 빈 곳은 없게 해 줘. 조각 아래에는 부드러운 그림자를 넣고, 마스킹 테이프는 내가 답한 컬러톤에 맞는 색으로 세 군데만 붙여 줘. 글자는 찢은 종이 조각에 명조체로 적은 \"2027\" 하나만 넣어 줘. 시계가 놓일 맨 위에는 하늘이나 바다처럼 단순한 사진을 놓아 줘. 다 만들면 쓴 사진의 주소를 알려 줘.",$=i=>document.getElementById(i);$('pr').textContent=T;
 $('more').onclick=()=>{const o=$('pr').classList.toggle('open');$('more').textContent=o?'접기':'프롬프트 전체 보기'};
 async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch(e){const a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}a.remove();return ok}}
 $('cp').onclick=async()=>{const c=$('cp');if(await copy(T)){c.classList.add('done');c.textContent='복사됐어요! 챗GPT에 붙여 넣으세요';setTimeout(()=>{c.classList.remove('done');c.textContent='비전보드 프롬프트 복사하기'},2500)}else{$('pr').classList.add('open');c.textContent='길게 눌러 직접 복사해 주세요'}};
